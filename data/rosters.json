@@ -1,0 +1,897 @@
+{
+  "season": 2027,
+  "teams": {
+    "57": {
+      "name": "Florida",
+      "abbr": "FLA",
+      "color": "0021a5",
+      "altColor": "fa4616"
+    },
+    "150": {
+      "name": "Duke",
+      "abbr": "DUKE",
+      "color": "00539b",
+      "altColor": "ffffff"
+    },
+    "258": {
+      "name": "Virginia",
+      "abbr": "UVA",
+      "color": "232d4b",
+      "altColor": "f84c1e"
+    },
+    "2641": {
+      "name": "Texas Tech",
+      "abbr": "TTU",
+      "color": "da291c",
+      "altColor": "000000"
+    },
+    "8": {
+      "name": "Arkansas",
+      "abbr": "ARK",
+      "color": "a32136",
+      "altColor": "ffffff"
+    },
+    "41": {
+      "name": "UConn",
+      "abbr": "CONN",
+      "color": "0c2340",
+      "altColor": "a2aaad"
+    },
+    "97": {
+      "name": "Louisville",
+      "abbr": "LOU",
+      "color": "c9001f",
+      "altColor": "ffffff"
+    },
+    "251": {
+      "name": "Texas",
+      "abbr": "TEX",
+      "color": "af5c37",
+      "altColor": "ffffff"
+    },
+    "153": {
+      "name": "North Carolina",
+      "abbr": "UNC",
+      "color": "7bafd4",
+      "altColor": "13294b"
+    },
+    "2599": {
+      "name": "St. John's",
+      "abbr": "SJU",
+      "color": "d10000",
+      "altColor": "101010"
+    },
+    "12": {
+      "name": "Arizona",
+      "abbr": "ARIZ",
+      "color": "cc0033",
+      "altColor": "003366"
+    },
+    "248": {
+      "name": "Houston",
+      "abbr": "HOU",
+      "color": "c8102e",
+      "altColor": "ffffff"
+    },
+    "66": {
+      "name": "Iowa State",
+      "abbr": "ISU",
+      "color": "ae192d",
+      "altColor": "ffc72a"
+    },
+    "2305": {
+      "name": "Kansas",
+      "abbr": "KU",
+      "color": "0051ba",
+      "altColor": "e8000d"
+    },
+    "2250": {
+      "name": "Gonzaga",
+      "abbr": "GONZ",
+      "color": "041e42",
+      "altColor": "c8102e"
+    },
+    "2390": {
+      "name": "Miami",
+      "abbr": "MIA",
+      "color": "f47423",
+      "altColor": "035131"
+    },
+    "2633": {
+      "name": "Tennessee",
+      "abbr": "TENN",
+      "color": "ff8200",
+      "altColor": "ffffff"
+    },
+    "222": {
+      "name": "Villanova",
+      "abbr": "VILL",
+      "color": "00205b",
+      "altColor": "13b5ea"
+    },
+    "96": {
+      "name": "Kentucky",
+      "abbr": "UK",
+      "color": "0033a0",
+      "altColor": "ffffff"
+    },
+    "333": {
+      "name": "Alabama",
+      "abbr": "ALA",
+      "color": "9e1b32",
+      "altColor": "ffffff"
+    },
+    "238": {
+      "name": "Vanderbilt",
+      "abbr": "VAN",
+      "color": "000000",
+      "altColor": "cfae70"
+    },
+    "139": {
+      "name": "Saint Louis",
+      "abbr": "SLU",
+      "color": "00539C",
+      "altColor": "ebebeb"
+    },
+    "2253": {
+      "name": "Grand Canyon",
+      "abbr": "GCU",
+      "color": "522398",
+      "altColor": "ffffff"
+    },
+    "2670": {
+      "name": "VCU",
+      "abbr": "VCU",
+      "color": "ffaf00",
+      "altColor": "000000"
+    },
+    "252": {
+      "name": "BYU",
+      "abbr": "BYU",
+      "color": "0047ba",
+      "altColor": "002e5d"
+    },
+    "269": {
+      "name": "Marquette",
+      "abbr": "MARQ",
+      "color": "003366",
+      "altColor": "ffcc00"
+    },
+    "239": {
+      "name": "Baylor",
+      "abbr": "BAY",
+      "color": "154734",
+      "altColor": "ffb81c"
+    },
+    "26": {
+      "name": "UCLA",
+      "abbr": "UCLA",
+      "color": "2774ae",
+      "altColor": "f2a900"
+    },
+    "30": {
+      "name": "USC",
+      "abbr": "USC",
+      "color": "9d2235",
+      "altColor": "ffc72c"
+    },
+    "77": {
+      "name": "Northwestern",
+      "abbr": "NU",
+      "color": "492f92",
+      "altColor": "ffffff"
+    },
+    "84": {
+      "name": "Indiana",
+      "abbr": "IU",
+      "color": "970310",
+      "altColor": "ffffff"
+    },
+    "120": {
+      "name": "Maryland",
+      "abbr": "MD",
+      "color": "ce1126",
+      "altColor": "ffffff"
+    },
+    "127": {
+      "name": "Michigan State",
+      "abbr": "MSU",
+      "color": "173f35",
+      "altColor": "ffffff"
+    },
+    "130": {
+      "name": "Michigan",
+      "abbr": "MICH",
+      "color": "00274c",
+      "altColor": "ffcb05"
+    },
+    "135": {
+      "name": "Minnesota",
+      "abbr": "MINN",
+      "color": "5e0a2f",
+      "altColor": "fab41c"
+    },
+    "158": {
+      "name": "Nebraska",
+      "abbr": "NEB",
+      "color": "e31937",
+      "altColor": "ffffff"
+    },
+    "164": {
+      "name": "Rutgers",
+      "abbr": "RUTG",
+      "color": "ce0e2d",
+      "altColor": "ffffff"
+    },
+    "194": {
+      "name": "Ohio State",
+      "abbr": "OSU",
+      "color": "ba0c2f",
+      "altColor": "a8adb4"
+    },
+    "213": {
+      "name": "Penn State",
+      "abbr": "PSU",
+      "color": "061440",
+      "altColor": "ffffff"
+    },
+    "264": {
+      "name": "Washington",
+      "abbr": "WASH",
+      "color": "33006f",
+      "altColor": "e8d3a2"
+    },
+    "275": {
+      "name": "Wisconsin",
+      "abbr": "WIS",
+      "color": "a00000",
+      "altColor": "ffffff"
+    },
+    "356": {
+      "name": "Illinois",
+      "abbr": "ILL",
+      "color": "ff5f05",
+      "altColor": "13294b"
+    },
+    "2294": {
+      "name": "Iowa",
+      "abbr": "IOWA",
+      "color": "231f20",
+      "altColor": "fcd116"
+    },
+    "2483": {
+      "name": "Oregon",
+      "abbr": "ORE",
+      "color": "00934b",
+      "altColor": "fff41b"
+    },
+    "2509": {
+      "name": "Purdue",
+      "abbr": "PUR",
+      "color": "ceb888",
+      "altColor": "000000"
+    }
+  },
+  "members": [
+    {
+      "name": "Dylan",
+      "players": [
+        {
+          "espnId": "5174971",
+          "name": "Rueben Chinyelu",
+          "teamId": "57",
+          "team": "Florida"
+        },
+        {
+          "espnId": "5174954",
+          "name": "Motiejus Krivas",
+          "teamId": "12",
+          "team": "Arizona"
+        },
+        {
+          "espnId": "4895783",
+          "name": "Nolan Winter",
+          "teamId": "275",
+          "team": "Wisconsin"
+        },
+        {
+          "espnId": "5174657",
+          "name": "Alex Condon",
+          "teamId": "57",
+          "team": "Florida"
+        },
+        {
+          "espnId": "4873093",
+          "name": "Dedan Thomas Jr.",
+          "teamId": "248",
+          "team": "Houston"
+        },
+        {
+          "espnId": "4858604",
+          "name": "Pryce Sandfort",
+          "teamId": "158",
+          "team": "Nebraska"
+        },
+        {
+          "espnId": "5311832",
+          "name": "David Mirkovic",
+          "teamId": "356",
+          "team": "Illinois"
+        },
+        {
+          "espnId": "5239838",
+          "name": "Matas Vokietaitis",
+          "teamId": "251",
+          "team": "Texas"
+        },
+        {
+          "espnId": "5144108",
+          "name": "Kayden Mingo",
+          "teamId": "239",
+          "team": "Baylor"
+        },
+        {
+          "espnId": "5144105",
+          "name": "Acaden Lewis",
+          "teamId": "2390",
+          "team": "Miami"
+        },
+        {
+          "espnId": "5175368",
+          "name": "Lazar Djokovic",
+          "teamId": "2670",
+          "team": "VCU"
+        },
+        {
+          "espnId": "5238203",
+          "name": "Somto Cyril",
+          "teamId": "2390",
+          "team": "Miami"
+        },
+        {
+          "espnId": "5210957",
+          "name": "Marcus Spears Jr.",
+          "teamId": "251",
+          "team": "Texas"
+        },
+        {
+          "espnId": "5041954",
+          "name": "Trey McKenney",
+          "teamId": "130",
+          "team": "Michigan"
+        },
+        {
+          "espnId": "5060700",
+          "name": "Joseph Tugler",
+          "teamId": "248",
+          "team": "Houston"
+        },
+        {
+          "espnId": "5101850",
+          "name": "Christian Gurdak",
+          "teamId": "164",
+          "team": "Rutgers"
+        },
+        {
+          "espnId": "5239571",
+          "name": "Braden Frager",
+          "teamId": "158",
+          "team": "Nebraska"
+        },
+        {
+          "espnId": "5144165",
+          "name": "Isaac Asuma",
+          "teamId": "135",
+          "team": "Minnesota"
+        },
+        {
+          "espnId": "5311844",
+          "name": "Johann Grunloh",
+          "teamId": "258",
+          "team": "Virginia"
+        },
+        {
+          "espnId": "5105658",
+          "name": "Dylan Darling",
+          "teamId": "2253",
+          "team": "Grand Canyon"
+        },
+        {
+          "espnId": "5075625",
+          "name": "Keyshawn Hall",
+          "teamId": "2599",
+          "team": "St. John's"
+        },
+        {
+          "espnId": "5312025",
+          "name": "Ivan Juric",
+          "teamId": "213",
+          "team": "Penn State"
+        },
+        {
+          "espnId": "5221321",
+          "name": "Jaylen Petty",
+          "teamId": "26",
+          "team": "UCLA"
+        },
+        {
+          "espnId": "5107198",
+          "name": "Cruz Davis",
+          "teamId": "2641",
+          "team": "Texas Tech"
+        },
+        {
+          "espnId": "5239707",
+          "name": "Amari McCottry",
+          "teamId": "139",
+          "team": "Saint Louis"
+        }
+      ]
+    },
+    {
+      "name": "Spencer",
+      "players": [
+        {
+          "espnId": "5142731",
+          "name": "Tyran Stokes",
+          "teamId": "2305",
+          "team": "Kansas"
+        },
+        {
+          "espnId": "5080489",
+          "name": "Thomas Haugh",
+          "teamId": "57",
+          "team": "Florida"
+        },
+        {
+          "espnId": "5044426",
+          "name": "Flory Bidunga",
+          "teamId": "97",
+          "team": "Louisville"
+        },
+        {
+          "espnId": "4684634",
+          "name": "Rodney Rice",
+          "teamId": "30",
+          "team": "USC"
+        },
+        {
+          "espnId": "5142609",
+          "name": "Juke Harris",
+          "teamId": "2633",
+          "team": "Tennessee"
+        },
+        {
+          "espnId": "4894445",
+          "name": "Braden Huff",
+          "teamId": "2250",
+          "team": "Gonzaga"
+        },
+        {
+          "espnId": "5142722",
+          "name": "Caleb Holt",
+          "teamId": "12",
+          "team": "Arizona"
+        },
+        {
+          "espnId": "5105823",
+          "name": "Pharrel Payne",
+          "teamId": "120",
+          "team": "Maryland"
+        },
+        {
+          "espnId": "5149078",
+          "name": "Moustapha Thiam",
+          "teamId": "130",
+          "team": "Michigan"
+        },
+        {
+          "espnId": "5210917",
+          "name": "Bruce Branch III",
+          "teamId": "252",
+          "team": "BYU"
+        },
+        {
+          "espnId": "5307569",
+          "name": "Quentin Coleman",
+          "teamId": "356",
+          "team": "Illinois"
+        },
+        {
+          "espnId": "5176481",
+          "name": "Andrew McKeever",
+          "teamId": "2294",
+          "team": "Iowa"
+        },
+        {
+          "espnId": "5101849",
+          "name": "Malachi Moreno",
+          "teamId": "96",
+          "team": "Kentucky"
+        },
+        {
+          "espnId": "4869764",
+          "name": "Elliot Cadeau",
+          "teamId": "130",
+          "team": "Michigan"
+        },
+        {
+          "espnId": "5144495",
+          "name": "Alijah Arenas",
+          "teamId": "30",
+          "team": "USC"
+        },
+        {
+          "espnId": "5144147",
+          "name": "Daniel Jacobsen",
+          "teamId": "2509",
+          "team": "Purdue"
+        },
+        {
+          "espnId": "5210950",
+          "name": "Obinna Ekezie Jr.",
+          "teamId": "97",
+          "team": "Louisville"
+        },
+        {
+          "espnId": "5105798",
+          "name": "Malik Reneau",
+          "teamId": "2390",
+          "team": "Miami"
+        },
+        {
+          "espnId": "4897438",
+          "name": "Trey Kaufman-Renn",
+          "teamId": "2305",
+          "team": "Kansas"
+        },
+        {
+          "espnId": "4904201",
+          "name": "Cade Tyson",
+          "teamId": "135",
+          "team": "Minnesota"
+        },
+        {
+          "espnId": "5347035",
+          "name": "Sayon Keita",
+          "teamId": "153",
+          "team": "North Carolina"
+        },
+        {
+          "espnId": "5196913",
+          "name": "Davis Fogle",
+          "teamId": "2250",
+          "team": "Gonzaga"
+        },
+        {
+          "espnId": "5142729",
+          "name": "Jordan Smith Jr.",
+          "teamId": "8",
+          "team": "Arkansas"
+        },
+        {
+          "espnId": "5345014",
+          "name": "Owen Foxwell",
+          "teamId": "275",
+          "team": "Wisconsin"
+        },
+        {
+          "espnId": "5210968",
+          "name": "Adonis Ratliff",
+          "teamId": "30",
+          "team": "USC"
+        }
+      ]
+    },
+    {
+      "name": "Ben",
+      "players": [
+        {
+          "espnId": "5187600",
+          "name": "Tyler Tanner",
+          "teamId": "238",
+          "team": "Vanderbilt"
+        },
+        {
+          "espnId": "5144086",
+          "name": "Nigel James Jr.",
+          "teamId": "269",
+          "team": "Marquette"
+        },
+        {
+          "espnId": "5347090",
+          "name": "Joaquim Boumtje Boumtje",
+          "teamId": "150",
+          "team": "Duke"
+        },
+        {
+          "espnId": "5369499",
+          "name": "Nikola Kusturica",
+          "teamId": "26",
+          "team": "UCLA"
+        },
+        {
+          "espnId": "5143604",
+          "name": "JT Toppin",
+          "teamId": "2641",
+          "team": "Texas Tech"
+        },
+        {
+          "espnId": "5095152",
+          "name": "Tounde Yessoufou",
+          "teamId": "2599",
+          "team": "St. John's"
+        },
+        {
+          "espnId": "5101809",
+          "name": "Shelton Henderson",
+          "teamId": "2390",
+          "team": "Miami"
+        },
+        {
+          "espnId": "5164368",
+          "name": "David Punch",
+          "teamId": "251",
+          "team": "Texas"
+        },
+        {
+          "espnId": "4873209",
+          "name": "Patrick Ngongba II",
+          "teamId": "150",
+          "team": "Duke"
+        },
+        {
+          "espnId": "5311903",
+          "name": "Massamba Diop",
+          "teamId": "2250",
+          "team": "Gonzaga"
+        },
+        {
+          "espnId": "5185443",
+          "name": "Miikka Muurinen",
+          "teamId": "8",
+          "team": "Arkansas"
+        },
+        {
+          "espnId": "4873184",
+          "name": "Aiden Sherrell",
+          "teamId": "84",
+          "team": "Indiana"
+        },
+        {
+          "espnId": "5182412",
+          "name": "Tyler Perkins",
+          "teamId": "222",
+          "team": "Villanova"
+        },
+        {
+          "espnId": "4684276",
+          "name": "Aden Holloway",
+          "teamId": "333",
+          "team": "Alabama"
+        },
+        {
+          "espnId": "5177233",
+          "name": "Terrence Brown",
+          "teamId": "153",
+          "team": "North Carolina"
+        },
+        {
+          "espnId": "5196916",
+          "name": "Braylon Mullins",
+          "teamId": "41",
+          "team": "UConn"
+        },
+        {
+          "espnId": "5101676",
+          "name": "Royce Parham",
+          "teamId": "269",
+          "team": "Marquette"
+        },
+        {
+          "espnId": "5060706",
+          "name": "Trent Perry",
+          "teamId": "26",
+          "team": "UCLA"
+        },
+        {
+          "espnId": "5144473",
+          "name": "Dylan Mingo",
+          "teamId": "239",
+          "team": "Baylor"
+        },
+        {
+          "espnId": "5106254",
+          "name": "Tamin Lipsey",
+          "teamId": "66",
+          "team": "Iowa State"
+        },
+        {
+          "espnId": "5105815",
+          "name": "Jaxon Kohler",
+          "teamId": "252",
+          "team": "BYU"
+        },
+        {
+          "espnId": "5107169",
+          "name": "Xaivian Lee",
+          "teamId": "2250",
+          "team": "Gonzaga"
+        },
+        {
+          "espnId": "5362459",
+          "name": "Luigi Suigo",
+          "teamId": "222",
+          "team": "Villanova"
+        },
+        {
+          "espnId": "5093142",
+          "name": "J.P. Estrella",
+          "teamId": "130",
+          "team": "Michigan"
+        },
+        {
+          "espnId": "5105546",
+          "name": "Malique Ewin",
+          "teamId": "2483",
+          "team": "Oregon"
+        }
+      ]
+    },
+    {
+      "name": "Parker",
+      "players": [
+        {
+          "espnId": "4711255",
+          "name": "Jeremy Fears Jr.",
+          "teamId": "127",
+          "team": "Michigan State"
+        },
+        {
+          "espnId": "5101833",
+          "name": "Amari Allen",
+          "teamId": "333",
+          "team": "Alabama"
+        },
+        {
+          "espnId": "5311846",
+          "name": "Thijs De Ridder",
+          "teamId": "258",
+          "team": "Virginia"
+        },
+        {
+          "espnId": "5221322",
+          "name": "Jake West",
+          "teamId": "77",
+          "team": "Northwestern"
+        },
+        {
+          "espnId": "5060709",
+          "name": "Robert Wright III",
+          "teamId": "252",
+          "team": "BYU"
+        },
+        {
+          "espnId": "5054083",
+          "name": "Silas Demary Jr.",
+          "teamId": "41",
+          "team": "UConn"
+        },
+        {
+          "espnId": "5103630",
+          "name": "John Blackwell",
+          "teamId": "150",
+          "team": "Duke"
+        },
+        {
+          "espnId": "5311896",
+          "name": "Ivan Kharchenkov",
+          "teamId": "12",
+          "team": "Arizona"
+        },
+        {
+          "espnId": "5214635",
+          "name": "Quinn Ellis",
+          "teamId": "2599",
+          "team": "St. John's"
+        },
+        {
+          "espnId": "5101623",
+          "name": "Markus Burton",
+          "teamId": "84",
+          "team": "Indiana"
+        },
+        {
+          "espnId": "5175007",
+          "name": "Andrej Stojakovic",
+          "teamId": "356",
+          "team": "Illinois"
+        },
+        {
+          "espnId": "5060708",
+          "name": "John Mobley Jr.",
+          "teamId": "194",
+          "team": "Ohio State"
+        },
+        {
+          "espnId": "5214642",
+          "name": "Tomislav Ivisic",
+          "teamId": "356",
+          "team": "Illinois"
+        },
+        {
+          "espnId": "4845361",
+          "name": "Jackson Shelstad",
+          "teamId": "97",
+          "team": "Louisville"
+        },
+        {
+          "espnId": "5254159",
+          "name": "Isaiah Johnson",
+          "teamId": "251",
+          "team": "Texas"
+        },
+        {
+          "espnId": "5060732",
+          "name": "Billy Richmond III",
+          "teamId": "8",
+          "team": "Arkansas"
+        },
+        {
+          "espnId": "4683769",
+          "name": "Kwame Evans Jr.",
+          "teamId": "222",
+          "team": "Villanova"
+        },
+        {
+          "espnId": "5165276",
+          "name": "Jeremiah Wilkinson",
+          "teamId": "8",
+          "team": "Arkansas"
+        },
+        {
+          "espnId": "5060705",
+          "name": "Zoom Diallo",
+          "teamId": "96",
+          "team": "Kentucky"
+        },
+        {
+          "espnId": "5105821",
+          "name": "Jaden Henley",
+          "teamId": "2253",
+          "team": "Grand Canyon"
+        },
+        {
+          "espnId": "5105643",
+          "name": "Tre White",
+          "teamId": "2305",
+          "team": "Kansas"
+        },
+        {
+          "espnId": "5107312",
+          "name": "LeJuan Watts",
+          "teamId": "264",
+          "team": "Washington"
+        },
+        {
+          "espnId": "4895776",
+          "name": "Devin Royal",
+          "teamId": "222",
+          "team": "Villanova"
+        },
+        {
+          "espnId": "4684268",
+          "name": "Fred Payne",
+          "teamId": "2483",
+          "team": "Oregon"
+        },
+        {
+          "espnId": "5241667",
+          "name": "Jamichael Stillwell",
+          "teamId": "2641",
+          "team": "Texas Tech"
+        }
+      ]
+    }
+  ]
+}

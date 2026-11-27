@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0B0E13">
+<title>Fantasy CBB League</title>
+<!-- Installable on a phone's home screen (manifest.json, icons/, sw.js) -->
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="CBB League">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top-bar">
+  <div class="top-bar-inner">
+    <div class="brand"><div class="brand-ball" aria-hidden="true"></div><h1>Fantasy <span>CBB</span></h1></div>
+    <div class="refresh"><span id="updatedAt"></span>
+      <button type="button" class="icon-btn account" id="accountBtn" hidden>?</button>
+      <button type="button" class="icon-btn help" id="helpBtn" aria-label="How the app works">?</button>
+      <button type="button" class="icon-btn" id="refreshBtn" aria-label="Refresh scores"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.3 5.7"/><path d="M20 4v7h-7"/></svg></button></div>
+  </div>
+</header>
+
+<main>
+  <section class="card sign-in" id="signIn" aria-label="Sign in"><p class="status">Connecting to the league…</p></section>
+
+  <nav class="week-bar league-only" aria-label="Choose a week" hidden>
+    <button type="button" id="prevWeek" aria-label="Previous week">‹</button>
+    <div class="week-title" aria-live="polite"><strong id="weekName">Week</strong><span id="weekDates"></span></div>
+    <button type="button" id="nextWeek" aria-label="Next week">›</button>
+  </nav>
+
+  <div class="members" role="tablist" aria-label="League members" id="memberTabs"></div>
+  <section class="score-card" id="scoreCard" aria-label="This week's score" hidden></section>
+  <p class="toast" id="actionMessage" role="status" hidden></p>
+  <p class="status" id="status" role="status">Loading rosters…</p>
+  <section class="alerts" id="alerts" aria-label="Alerts" aria-live="polite" hidden></section>
+
+  <div class="player-tools league-only" id="playerTools" hidden>
+    <button type="button" class="chip" id="sortBest" aria-pressed="false">⭐ Best first</button>
+    <button type="button" class="chip" id="openOnly" aria-pressed="false">Open games only</button>
+  </div>
+  <ul class="cards" id="players" aria-label="Players and their games"></ul>
+  <section id="lineup" aria-label="Lineup" hidden></section>
+  <section id="standings" aria-label="Standings" hidden></section>
+  <section id="log" aria-label="Weekly log" hidden></section>
+  <section id="moves" aria-label="Free agents, trades and history" hidden>
+    <div class="segments" role="tablist" aria-label="Moves" id="movesTabs">
+      <button type="button" role="tab" data-moves="freeAgents" aria-selected="true">Free Agents</button>
+      <button type="button" role="tab" data-moves="trades" aria-selected="false">Trades</button>
+      <button type="button" role="tab" data-moves="history" aria-selected="false">History</button>
+    </div>
+    <div id="freeAgentsPane">
+      <h2 class="section-title">Free agents <span id="faCount"></span></h2>
+      <p class="hint">Players at league schools who aren't on any roster, with their season so far. Players who haven't played a game this season aren't listed.</p>
+      <p class="pickup-banner" id="pickupBanner"></p>
+      <div class="fa-tools">
+        <input type="search" id="faSearch" placeholder="Search a player or team" aria-label="Search free agents">
+        <select id="faSort" aria-label="Sort free agents">
+          <option value="total">Total fantasy pts</option>
+          <option value="perGame">Fantasy pts per game (3+ games)</option>
+        </select>
+      </div>
+      <p class="status" id="faStatus" role="status"></p>
+      <ul class="board" id="faList"></ul>
+      <button type="button" class="pick-btn" id="faMore" hidden>Show more</button>
+    </div>
+    <div id="tradesPane" hidden></div>
+    <div id="historyPane" hidden></div>
+  </section>
+
+  <p class="scoring league-only" hidden>Scoring: PTS 1 · REB 1.2 · AST 1.5 · STL 2.5 · BLK 2.5 · TO −2 · double-double +5 · triple-double +20 (one bonus per game).
+    Projections are season averages. Stats from ESPN. Picks and moves are shared with the whole league.</p>
+</main>
+
+<dialog class="profile" id="profile" aria-label="Player profile"></dialog>
+<dialog class="profile" id="guide" aria-label="How the app works"></dialog>
+
+<nav class="tab-bar league-only" aria-label="Sections" hidden>
+  <div class="tab-bar-inner" id="viewTabs">
+    <button type="button" data-view="players" aria-current="page">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.6 3.4-5.5 6.5-5.5s5.7 1.9 6.5 5.5"/><path d="M16 4.6a3.5 3.5 0 0 1 0 6.8M18.5 14.8c1.6.8 2.6 2.6 3 5.2"/></svg>
+      Players</button>
+    <button type="button" data-view="lineup">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2.5"/><path d="M8 8h8M8 12h8M8 16h5"/></svg>
+      Lineup</button>
+    <button type="button" data-view="standings">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0z"/><path d="M7 6H4a3 3 0 0 0 3 4M17 6h3a3 3 0 0 1-3 4"/></svg>
+      Standings</button>
+    <button type="button" data-view="log">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+      Log</button>
+    <button type="button" data-view="moves">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h13l-3.5-3.5M20 16H7l3.5 3.5"/></svg>
+      Moves</button>
+  </div>
+</nav>
+
+<script src="scoring.js"></script>
+<script src="espn.js"></script>
+<script src="picks.js"></script>
+<script src="transactions.js"></script>
+<script src="app.js"></script>
+<script>
+  // The helper that lets the installed app open offline (see sw.js).
+  if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => { /* the app works without it */ });
+</script>
+<script type="module">
+  // The league database, or on this computer with ?demo=Name, a test mode without signing in.
+  const demo = new URLSearchParams(location.search).get("demo");
+  if (demo && ["localhost", "127.0.0.1"].includes(location.hostname)) import("./demo-db.js");
+  else import("./firebase-db.js");
+</script>
+</body>
+</html>
